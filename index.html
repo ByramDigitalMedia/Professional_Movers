@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Professionals</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 
+CREATED: NOVEMBER 24, 2025
+AUTHOR: BDM JP
+-->
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#fff;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ff3366;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,10 20,50 50,90 80,50" fill="none" stroke="url(#logoGrad)" stroke-width="3" />
+                    <circle cx="50" cy="50" r="5" fill="url(#logoGrad)" />
+                </svg>
+                <span class="logo-text">Moving Professionals</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#more" class="nav-link">More</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Get In Touch</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-badge">Moving Professionals</div>
+                <h1 class="hero-title">
+                    <span class="line"><span>Redefine</span></span>
+                    <span class="line"><span>Your <span class="accent">Moving</span></span></span>
+                    <span class="line"><span>Experience</span></span>
+                </h1>
+                <p class="hero-description">
+                    Moving is no small task, and many people have heard horror stories about unreliable movers.
+                    That’s exactly why we’re here — to make your move safe, simple, and completely stress-free. When you
+                    choose the right team, everything falls into place.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">Moving</span>
+                        <span class="stat-label">Exclusive Pieces</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Hauling</span>
+                        <span class="stat-label">Fast Delivery</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Logistics</span>
+                        <span class="stat-label">Sustainable</span>
+                    </div>
+                </div>
+                <div class="cta-group">
+                    <a href="#collections" class="cta-button primary">Explore Collection</a>
+                    <a href="#featured" class="cta-button outline">Watch Runway</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-wrapper">
+                    <div class="hero-carousel">
+                        <div class="carousel-slide active">
+                            <img src="images/moving-hero-01.jpg" alt="moving">
+
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/moving-hero-02.jpg" alt="Fashion Model 2">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/moving-hero-03.jpg" alt="Fashion Model 3">
+                        </div>
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-indicators">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="floating-tags">
+                        <div class="tag">Limited Edition</div>
+                        <div class="tag">Handcrafted</div>
+                        <div class="tag">Premium Quality</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <section class="collections" id="services">
+        <div class="section-header">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">What We Can Do For You</p>
+        </div>
+
+        <div class="category-tabs">
+            <button class="tab-btn active" data-category="all">Moving</button>
+            <button class="tab-btn" data-category="loading">Loading</button>
+            <button class="tab-btn" data-category="transport">Transport</button>
+            <button class="tab-btn" data-category="accessories">Assembly</button>
+            <button class="tab-btn" data-category="supplies">Supplies</button>
+        </div>
+
+        <div class="grid" id="collectionsGrid">
+            <div class="collection-card" data-category="supplies">
+                <div class="collection-thumbnail">
+                    <img src="images/moving-edge.jpg" alt="moving">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Packing</h3>
+                    <p class="card-price">From $299</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="loading">
+                <div class="collection-thumbnail">
+                    <img src="images/loading.jpg" alt="loading">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Loading</h3>
+                    <p class="card-price">From $899</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="transport">
+                <div class="collection-thumbnail">
+                    <img src="images/truck.jpg" alt="truck">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Transport</h3>
+                    <p class="card-price">From $399</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="accessories">
+                <div class="collection-thumbnail">
+                    <img src="images/assembly.png" alt="assembly">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Assembly</h3>
+                    <p class="card-price">From $149</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="supplies">
+                <div class="collection-thumbnail">
+                    <img src="images/supplies.jpg" alt="supplies">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Supplies</h3>
+                    <p class="card-price">From $249</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="men">
+                <div class="collection-thumbnail">
+                    <img src="images/storage.jpg" alt="storage">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Storage</h3>
+                    <p class="card-price">From $199</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="limited">
+                <div class="collection-thumbnail">
+                    <img src="images/logistics.jpg" alt="logistics">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Logistics</h3>
+                    <p class="card-price">From $1,299</p>
+                </div>
+            </div>
+            <div class="collection-card" data-category="accessories">
+                <div class="collection-thumbnail">
+                    <img src="images/fragile.jpg" alt="fragile items">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Special Handling</h3>
+                    <p class="card-price">From $89</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured" id="more">
+        <div class="featured-container">
+            <div class="featured-hero">
+                <div class="featured-content">
+                    <span class="label">Driven with Care</span>
+                    <h2>The Art of Moving</h2>
+                    <p>Where experience meets efficiency. Our skilled team combines proven techniques with modern tools
+                        to deliver a smooth, stress-free moving experience. Every move is handled with precision,
+                        protection, and professionalism—because your belongings deserve the best care.</p>
+
+
+                    <div class="feature-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🚚</div>
+                            <div class="highlight-title">Reliable Service</div>
+                            <div class="highlight-desc">On-time arrivals and dependable movers you can trust from start
+                                to finish.</div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🛡️</div>
+                            <div class="highlight-title">Safe Handling</div>
+                            <div class="highlight-desc">Your belongings are packed, protected, and transported with the
+                                utmost care.</div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">💼</div>
+                            <div class="highlight-title">Professional</div>
+                            <div class="highlight-desc">Experienced movers trained to handle everything from delicate
+                                items to heavy furniture.</div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="featured-image-section">
+                    <div class="featured-image-grid">
+                        <div class="featured-img">
+                            <img src="images/art-of-moving-01.jpg" alt="moving">
+                        </div>
+                        <div class="featured-img">
+                            <img src="images/art-of-moving-02.jpg" alt="moving">
+                        </div>
+                        <div class="featured-img">
+                            <img src="images/art-of-moving-03.jpg" alt="moving">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <div class="testimonials-header">
+                    <h3>What Our Customers Say</h3>
+                    <p class="section-subtitle">Real stories from clients</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <div class="testimonial-quote">
+                            "This moving team made my entire relocation stress-free. Their care, efficiency, and
+                            attention to detail were incredible. Everything arrived safely and on time."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">S</div>
+                            <div class="author-info">
+                                <h4>Melanie Ralston</h4>
+                                <p>Homeowner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <div class="testimonial-quote">
+                            "I loved how professional and organized they were. They handled my furniture with care and
+                            made the whole process smoother than I ever expected."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">M</div>
+                            <div class="author-info">
+                                <h4>Jackie Brown</h4>
+                                <p>Creative Director</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <div class="testimonial-quote">
+                            "I've used their moving services several times now, and they impress me every single time.
+                            Reliable, fast, and consistently excellent."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <h4>Marcellus Wallace</h4>
+                                <p>Entrepreneur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm">
+                        <span style="color: #ff0000;">Apologies, the form is currently unavailable.</span>
+                        <br><br>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us more about your inquiry..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Visit Our Office</h3>
+                            <p>2 Cranberry Square<br>
+                                Byram, NJ<br>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <p>Main: <a href="tel:+9733496522">(973) 349-6522</a><br>
+                                Support: <a href="tel:+9733496522">(973) 349-6522</a><br>
+                                Mon-Fri, 9AM-6PM EST</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <p>General: <a
+                                    href="mailto:contact@byramdigitalmedia.com">contact@byramdigitalmedia.com</a><br>
+                                Support: <a
+                                    href="mailto:contact@byramdigitalmedia.com">contact@byramdigitalmedia.com</a><br>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-section">
+                <div class="map-container">
+
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96416.60783964618!2d-74.80170679027444!3d40.959162717697346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c377a0d435989d%3A0xe1d78d1e81b3ca7e!2sByram%20Township%2C%20NJ!5e0!3m2!1sen!2sus!4v1764098714457!5m2!1sen!2sus"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Moving Professionals</h3>
+                <p>Redefining your moving experience.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">f</a>
+                    <a href="#" class="social-link">t</a>
+                    <a href="#" class="social-link">i</a>
+                    <a href="#" class="social-link">p</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Moving</a></li>
+                    <li><a href="#">Loading</a></li>
+                    <li><a href="#">Transport</a></li>
+                    <li><a href="#">Assembly</a></li>
+                    <li><a href="#">Supplies</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Payments</a></li>
+                    <li><a href="#">Scheduling</a></li>
+                    <li><a href="#">Insurance</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Moving Professionals | Designed by <a href="https://byramdigitalmedia.com"
+                    target="_blank" rel="nofollow" style="color: var(--accent); text-decoration: none;">BDM</a>
+            </p>
+            <div class="payment-methods">
+                <div class="payment-icon">VISA</div>
+                <div class="payment-icon">MC</div>
+                <div class="payment-icon">AMEX</div>
+                <div class="payment-icon">PAY</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
